@@ -1,0 +1,669 @@
+\documentclass[a4paper,10pt]{article}
+\usepackage{eumat}
+
+\begin{document}
+\begin{eulernotebook}
+\eulerheading{Tugas Aplikasi Komputer 1}
+\begin{eulercomment}
+Nama: Dea Putri Nugraheni (25030630019)
+
+
+\begin{eulercomment}
+\eulerheading{Daftar Software Aplikasi Pembelajaran Matematika}
+\begin{eulercomment}
+1. MATLAB (mathworks.com)  [Komersial] - CAS: Sesuai; Analisis
+Numerik:     Sangat Sesuai; Statistika: Sesuai; Geometri: Tidak
+Sesuai; Optimisasi:     Sesuai; Pend. Matematika: Sesuai; Pengalaman:
+Menguasai
+
+2. Wolfram Mathematica (wolfram.com/mathematica)  [Komersial] - CAS:
+Sangat Sesuai; Analisis Numerik: Sesuai; Statistika: Sesuai; Geometri:
+Sesuai; Optimisasi: Sesuai; Pend. Matematika: Sesuai; Pengalaman:
+Sudah tahu, belum menggunakan
+
+3. IBM SPSS Statistics (ibm.com/products/spss-statistics)  [Komersial]
+-     CAS: Tidak Sesuai; Analisis Numerik: Tidak Sesuai; Statistika:
+Sangat     Sesuai; Geometri: Tidak Sesuai; Optimisasi: Tidak Sesuai;
+Pend.     Matematika: Sesuai; Pengalaman: Sudah tahu, belum
+menggunakan
+
+4. Maple (maplesoft.com)  [Komersial] - CAS: Sangat Sesuai; Analisis
+Numerik: Sesuai; Statistika: Sesuai; Geometri: Sesuai; Optimisasi:
+Tidak Sesuai; Pend. Matematika: Sesuai; Pengalaman: Sudah tahu, belum
+menggunakan
+
+5. GeoGebra (geogebra.org)  [Gratis] - CAS: Sesuai; Analisis Numerik:
+Tidak Sesuai; Statistika: Sesuai; Geometri: Sangat Sesuai; Optimisasi:
+Tidak Sesuai; Pend. Matematika: Sangat Sesuai; Pengalaman: Menguasai
+
+6. Desmos (desmos.com)  [Gratis] - CAS: Tidak Sesuai; Analisis
+Numerik:     Sesuai; Statistika: Tidak Sesuai; Geometri: Sesuai;
+Optimisasi: Tidak     Sesuai; Pend. Matematika: Sangat Sesuai;
+Pengalaman: Menguasai
+
+7. Photomath (photomath.com)  [Gratis] - CAS: Tidak Sesuai; Analisis
+Numerik: Sesuai; Statistika: Tidak Sesuai; Geometri: Tidak Sesuai;
+Optimisasi: Tidak Sesuai; Pend. Matematika: Sesuai; Pengalaman:
+Menguasai
+
+8. GNU Octave (octave.org)  [Open Source] - CAS: Tidak Sesuai;
+Analisis     Numerik: Sangat Sesuai; Statistika: Sesuai; Geometri:
+Tidak Sesuai;     Optimisasi: Sesuai; Pend. Matematika: Sesuai;
+Pengalaman: Menguasai
+
+9. Python (NumPy/SciPy) (python.org)  [Open Source] - CAS: Sesuai;
+Analisis Numerik: Sangat Sesuai; Statistika: Sesuai; Geometri: Sesuai;
+Optimisasi: Sesuai; Pend. Matematika: Sesuai; Pengalaman: Menguasai
+
+10. SageMath (sagemath.org)  [Open Source] - CAS: Sangat Sesuai;
+Analisis     Numerik: Sesuai; Statistika: Sesuai; Geometri: Sesuai;
+Optimisasi:     Tidak Sesuai; Pend. Matematika: Sesuai; Pengalaman:
+Baru tahu
+
+11. Maxima (maxima.sourceforge.io)  [Open Source] - CAS: Sangat
+Sesuai;     Analisis Numerik: Sesuai; Statistika: Tidak Sesuai;
+Geometri: Tidak     Sesuai; Optimisasi: Tidak Sesuai; Pend.
+Matematika: Sesuai;     Pengalaman: Menguasai
+
+12. R (r-project.org)  [Open Source] - CAS: Tidak Sesuai; Analisis
+Numerik: Sesuai; Statistika: Sangat Sesuai; Geometri: Tidak Sesuai;
+Optimisasi: Sesuai; Pend. Matematika: Sesuai; Pengalaman: Menguasai
+
+
+Untuk grafik di bawah ini, kesesuaian diberi skor: Sangat Sesuai = 3,
+Sesuai = 2, Tidak Sesuai = 1 (kolom: CAS, Analisis Numerik,
+Statistika, Geometri, Optimisasi, Pend. Matematika).
+
+\end{eulercomment}
+\begin{eulerprompt}
+>names=["MATLAB","Mathematica","SPSS","Maple","GeoGebra","Desmos", ...
+>  "Photomath","Octave","Python","SageMath","Maxima","R"];
+>kategori=["CAS","Numerik","Statistika","Geometri","Optimisasi","Pend.Mat"];
+>A=[2,3,2,1,2,2; ...
+>   3,2,2,2,2,2; ...
+>   1,1,3,1,1,2; ...
+>   3,2,2,2,1,2; ...
+>   2,1,2,3,1,3; ...
+>   1,2,1,2,1,3; ...
+>   1,2,1,1,1,2; ...
+>   1,3,2,1,2,2; ...
+>   2,3,2,2,2,2; ...
+>   3,2,2,2,1,2; ...
+>   3,2,1,1,1,2; ...
+>   1,2,3,1,2,2];
+>total=sum(A)'
+\end{eulerprompt}
+\begin{euleroutput}
+  [12,  13,  9,  12,  12,  10,  8,  11,  13,  12,  10,  11]
+\end{euleroutput}
+\begin{eulerprompt}
+>kode=["MATL","Math","SPSS","Mapl","GeoG","Desm", ...
+>  "Phot","Octa","Pyth","Sage","Maxi","R"];
+>aspect(1.75); columnsplot(total,kode); title("Total Skor Kesesuaian Software"):
+\end{eulerprompt}
+\eulerimg{15}{images/TugasAplikom1_Dea_command_comment (4)-001.png}
+\begin{eulerprompt}
+>rata=(sum(A')/rows(A))'
+\end{eulerprompt}
+\begin{euleroutput}
+  [1.91667,  2.08333,  1.91667,  1.58333,  1.41667,  2.16667]
+\end{euleroutput}
+\begin{eulerprompt}
+>aspect(1.75); columnsplot(rata,kategori); title("Rata-rata Skor per Kategori"):
+\end{eulerprompt}
+\eulerimg{15}{images/TugasAplikom1_Dea_command_comment (4)-002.png}
+\begin{eulercomment}
+Kode: MATL = MATLAB, Math = Mathematica, SPSS = IBM SPSS Statistics,
+Mapl = Maple, GeoG = GeoGebra, Desm = Desmos, Phot = Photomath, Octa =
+GNU Octave, Pyth = Python, Sage = SageMath, Maxi = Maxima, R = R.
+Tabel skor ditampilkan dengan perintah writetable.
+\end{eulercomment}
+\begin{eulerprompt}
+>writetable(A,labr=kode,labc=kategori);
+\end{eulerprompt}
+\begin{euleroutput}
+                   CAS   Numerik Statistika  Geometri Optimisasi  Pend.Mat
+        MATL         2         3          2         1          2         2
+        Math         3         2          2         2          2         2
+        SPSS         1         1          3         1          1         2
+        Mapl         3         2          2         2          1         2
+        GeoG         2         1          2         3          1         3
+        Desm         1         2          1         2          1         3
+        Phot         1         2          1         1          1         2
+        Octa         1         3          2         1          2         2
+        Pyth         2         3          2         2          2         2
+        Sage         3         2          2         2          1         2
+        Maxi         3         2          1         1          1         2
+           R         1         2          3         1          2         2
+\end{euleroutput}
+\begin{eulercomment}
+Pengalaman penggunaan: 1 = Menguasai, 0 = belum menguasai.
+\end{eulercomment}
+\begin{eulerprompt}
+>menguasai=[1,0,0,0,1,1,1,1,1,0,1,1];
+>sum(menguasai)
+\end{eulerprompt}
+\begin{euleroutput}
+  8
+\end{euleroutput}
+\begin{eulerprompt}
+>names[nonzeros(menguasai)]
+\end{eulerprompt}
+\begin{euleroutput}
+  MATLAB
+  GeoGebra
+  Desmos
+  Photomath
+  Octave
+  Python
+  Maxima
+  R
+\end{euleroutput}
+\begin{eulercomment}
+\begin{eulercomment}
+\eulerheading{Profil Singkat dan Sejarah Software}
+\begin{eulercomment}
+MATLAB: Dikembangkan oleh Cleve Moler dan dikomersialkan melalui MathWorks
+\end{eulercomment}
+\begin{eulerttcomment}
+    pada tahun 1984 di Amerika Serikat. Dibuat untuk memudahkan mahasiswa
+    dan peneliti melakukan komputasi numerik tanpa bahasa pemrograman
+    tingkat rendah.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+Wolfram Mathematica: Dikembangkan oleh Stephen Wolfram dan dirilis tahun
+\end{eulercomment}
+\begin{eulerttcomment}
+    1988 di Amerika Serikat untuk menggabungkan komputasi simbolik,
+    numerik, visualisasi, dan pemrograman.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+IBM SPSS Statistics: Dikembangkan tahun 1968 di Stanford University,
+\end{eulercomment}
+\begin{eulerttcomment}
+    Amerika Serikat, oleh Norman H. Nie, C. Hadlai Hull, dan Dale H. Bent
+    untuk analisis data statistik.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+Maple: Mulai dikembangkan pada awal 1980-an di University of Waterloo,
+\end{eulercomment}
+\begin{eulerttcomment}
+    Kanada, untuk menyediakan sistem aljabar komputer bagi pendidikan dan
+    penelitian.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+GeoGebra: Dikembangkan oleh Markus Hohenwarter pada tahun 2002 di
+\end{eulercomment}
+\begin{eulerttcomment}
+    University of Salzburg, Austria, untuk menggabungkan geometri dinamis
+    dan aljabar komputer.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+Desmos: Didirikan oleh Eli Luberoff pada tahun 2011 di Amerika Serikat
+\end{eulercomment}
+\begin{eulerttcomment}
+    sebagai kalkulator grafik web gratis yang mudah diakses.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+Photomath: Dibuat oleh Damir Sabol dan diluncurkan tahun 2014 di Zagreb,
+\end{eulercomment}
+\begin{eulerttcomment}
+    Kroasia, untuk membantu siswa memahami langkah penyelesaian soal
+    matematika melalui pemindaian.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+GNU Octave: Dikembangkan oleh John W. Eaton sekitar tahun 1988 sebagai
+\end{eulercomment}
+\begin{eulerttcomment}
+    alternatif open-source yang kompatibel dengan sintaks MATLAB.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+Python: Diciptakan oleh Guido van Rossum pada tahun 1991 di Belanda dan
+\end{eulercomment}
+\begin{eulerttcomment}
+    berkembang menjadi platform komputasi matematika ilmiah yang dominan.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+SageMath: Dikembangkan oleh William Stein pada tahun 2005 di Amerika
+\end{eulercomment}
+\begin{eulerttcomment}
+    Serikat sebagai alternatif open-source yang mengintegrasikan berbagai
+    paket matematika ke dalam satu antarmuka berbasis Python.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+Maxima: Berasal dari proyek Macsyma yang dimulai di MIT, Amerika Serikat,
+\end{eulercomment}
+\begin{eulerttcomment}
+    pada akhir 1960-an untuk komputasi aljabar simbolik murni.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+R: Dikembangkan oleh Ross Ihaka dan Robert Gentleman di University of
+\end{eulercomment}
+\begin{eulerttcomment}
+    Auckland, Selandia Baru, pada tahun 1993 sebagai perangkat lunak open-
+    source khusus statistika dan analisis data.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\begin{eulercomment}
+\eulerheading{Struktur Analisis Software Matematika}
+\begin{eulercomment}
+\end{eulercomment}
+\eulersubheading{GeoGebra}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Dikembangkan oleh Markus Hohenwarter pada
+\end{eulercomment}
+\begin{eulerttcomment}
+    tahun 2002 di University of Salzburg, Austria.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Digunakan untuk memvisualisasikan pembelajaran
+\end{eulercomment}
+\begin{eulerttcomment}
+    geometri, aljabar, statistika, kalkulus, dan program linear ke dalam
+    satu platform yang terintegrasi agar konsep abstrak mudah dipahami.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Menghubungkan tampilan aljabar dan tampilan grafik
+\end{eulercomment}
+\begin{eulerttcomment}
+    secara dinamis; perubahan pada fungsi di satu panel akan memperbarui
+    panel lainnya secara otomatis.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Sangat efektif untuk eksplorasi matematika interaktif, khususnya
+\end{eulercomment}
+\begin{eulerttcomment}
+    dalam memplot kurva dua dimensi, merender permukaan multivariabel,
+    serta memvisualisasikan daerah penyelesaian yang memenuhi kendala
+    dalam masalah program linear.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{MATLAB}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Dikembangkan oleh Cleve Moler (MathWorks) pada
+\end{eulercomment}
+\begin{eulerttcomment}
+    tahun 1984 di Amerika Serikat.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Komputasi numerik berkinerja tinggi, simulasi
+\end{eulercomment}
+\begin{eulerttcomment}
+    sistem, dan pemodelan matematika kompleks untuk menghindari
+    pemrograman tingkat rendah.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Mengeksekusi perintah berbasis array atau matriks
+\end{eulercomment}
+\begin{eulerttcomment}
+    sebagai struktur data dasar melalui interpreter khusus dan berbagai
+    toolbox tambahan.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Pilihan utama untuk standar industri dan simulasi komputasi
+\end{eulercomment}
+\begin{eulerttcomment}
+    berat, walau memiliki batasan aksesibilitas akibat biaya lisensi
+    komersial.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{Wolfram Mathematica}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Dirilis oleh Stephen Wolfram pada tahun 1988
+\end{eulercomment}
+\begin{eulerttcomment}
+    di Amerika Serikat.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Mengerjakan komputasi matematis simbolik tingkat
+\end{eulercomment}
+\begin{eulerttcomment}
+    lanjut, pemodelan data, dan visualisasi algoritma yang rumit.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Menggunakan bahasa pemrograman fungsional proprietari
+\end{eulercomment}
+\begin{eulerttcomment}
+    (Wolfram Language) yang memproses ekspresi matematika dalam format
+    notebook interaktif.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Ekosistem yang luar biasa kuat untuk kalkulus murni dan aljabar
+\end{eulercomment}
+\begin{eulerttcomment}
+    abstrak, namun memiliki kurva pembelajaran bahasa pemrograman yang
+    cukup curam.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{IBM SPSS Statistics}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Diciptakan oleh Norman H. Nie, C. Hadlai Hull,
+\end{eulercomment}
+\begin{eulerttcomment}
+    dan Dale H. Bent pada tahun 1968 di Stanford University, Amerika
+    Serikat.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Melakukan pengolahan data statistik, riset ilmu
+\end{eulercomment}
+\begin{eulerttcomment}
+    sosial, dan pengujian hipotesis (uji-t, ANOVA, regresi) tanpa perlu
+    menulis kode rumit.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Beroperasi melalui antarmuka grafis (GUI) interaktif
+\end{eulercomment}
+\begin{eulerttcomment}
+    berupa spreadsheet data yang didukung oleh menu dropdown analisis.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Memudahkan peneliti non-programmer dalam analisis statistik,
+\end{eulercomment}
+\begin{eulerttcomment}
+    meskipun kurang fleksibel untuk pemodelan matematis murni.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{Maple}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Dikembangkan oleh tim riset di University of
+\end{eulercomment}
+\begin{eulerttcomment}
+    Waterloo, Kanada, pada awal 1980-an.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Menyediakan sistem aljabar komputer (CAS) untuk
+\end{eulercomment}
+\begin{eulerttcomment}
+    menyederhanakan ekspresi aljabar dan memecahkan persamaan diferensial.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Menerima input matematika dalam notasi standar melalui
+\end{eulercomment}
+\begin{eulerttcomment}
+    worksheet dan mengembalikannya dalam bentuk analitik.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Sangat andal untuk keperluan akademis terkait kalkulus, tetapi
+\end{eulercomment}
+\begin{eulerttcomment}
+    kalah populer di bidang komputasi numerik dibandingkan MATLAB atau
+    Python.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{Desmos}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Didirikan oleh Eli Luberoff pada tahun 2011 di
+\end{eulercomment}
+\begin{eulerttcomment}
+    Amerika Serikat.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Sebagai kalkulator grafik interaktif gratis yang
+\end{eulercomment}
+\begin{eulerttcomment}
+    mudah diakses untuk menggambar fungsi dan mengeksplorasi hubungan
+    antar variabel matematika.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Merender persamaan matematis menjadi grafik secara
+\end{eulercomment}
+\begin{eulerttcomment}
+    langsung di dalam peramban web (browser) tanpa instalasi.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Sangat cocok untuk eksplorasi matematika dasar hingga menengah
+\end{eulercomment}
+\begin{eulerttcomment}
+    dengan antarmuka yang sangat responsif dan intuitif bagi siswa sekolah
+    dan mahasiswa.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{Photomath}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Diluncurkan oleh Damir Sabol pada tahun 2014
+\end{eulercomment}
+\begin{eulerttcomment}
+    di Zagreb, Kroasia.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Membantu siswa memeriksa jawaban dan memahami
+\end{eulercomment}
+\begin{eulerttcomment}
+    penjabaran solusi langkah demi langkah secara mandiri.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Memanfaatkan kamera ponsel dan teknologi Optical
+\end{eulercomment}
+\begin{eulerttcomment}
+    Character Recognition (OCR) untuk membaca persamaan, lalu mesin
+    aljabarnya menyelesaikan soal tersebut.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Sangat praktis sebagai alat bantu evaluasi cepat, namun rentan
+\end{eulercomment}
+\begin{eulerttcomment}
+    disalahgunakan untuk menyalin jawaban tanpa memahami konsep dasarnya.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{GNU Octave}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Dikembangkan oleh John W. Eaton mulai tahun
+\end{eulercomment}
+\begin{eulerttcomment}
+    1988 sebagai proyek open-source.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Menyediakan alternatif gratis untuk komputasi
+\end{eulercomment}
+\begin{eulerttcomment}
+    numerik dan pemrograman ilmiah yang serupa dengan MATLAB.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Membaca dan mengeksekusi skrip berformat matriks
+\end{eulercomment}
+\begin{eulerttcomment}
+    menggunakan interpreter baris perintah atau GUI sederhana.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Solusi terbaik bagi mahasiswa yang memerlukan fungsionalitas
+\end{eulercomment}
+\begin{eulerttcomment}
+    numerik setara MATLAB tanpa membebani biaya lisensi perangkat lunak
+    komersial.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{Python (NumPy, SciPy, SymPy)}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Diciptakan oleh Guido van Rossum pada tahun
+\end{eulercomment}
+\begin{eulerttcomment}
+    1991 di Belanda.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Memfasilitasi berbagai komputasi matematis mulai
+\end{eulercomment}
+\begin{eulerttcomment}
+    dari operasi matriks, fungsi statistik, hingga kalkulus simbolik dalam
+    satu bahasa serbaguna.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Memuat pustaka pihak ketiga (seperti NumPy untuk numerik
+\end{eulercomment}
+\begin{eulerttcomment}
+    atau SymPy untuk simbolik) ke dalam skrip Python untuk dieksekusi oleh
+    mesin.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Perangkat lunak paling fleksibel yang menjembatani matematika
+\end{eulercomment}
+\begin{eulerttcomment}
+    komputasi murni dengan ilmu data, kecerdasan buatan, dan pengembangan
+    aplikasi.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{SageMath}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Dikembangkan oleh William Stein pada tahun
+\end{eulercomment}
+\begin{eulerttcomment}
+    2005 di Amerika Serikat.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Menciptakan alternatif open-source tunggal yang
+\end{eulercomment}
+\begin{eulerttcomment}
+    kompetitif terhadap Mathematica dan Maple dengan menyatukan berbagai
+    pustaka perangkat lunak bebas.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Menggunakan Python sebagai bahasa antarmuka utama untuk
+\end{eulercomment}
+\begin{eulerttcomment}
+    mengendalikan perangkat lunak komputasi di baliknya (seperti Maxima,
+    R, dan GAP).
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Sangat komprehensif untuk penelitian lanjutan karena merangkum
+\end{eulercomment}
+\begin{eulerttcomment}
+    ratusan alat khusus ke dalam satu lingkungan kerja yang dapat diakses
+    melalui browser.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{Maxima}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Turunan sistem Macsyma dari MIT yang
+\end{eulercomment}
+\begin{eulerttcomment}
+    dikembangkan pada akhir 1960-an di Amerika Serikat.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Memecahkan persoalan komputasi aljabar simbolik,
+\end{eulercomment}
+\begin{eulerttcomment}
+    diferensiasi, integrasi, manipulasi polinom, dan mencari solusi eksak
+    sebuah persamaan.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Mengolah aturan matematis dan algoritma manipulasi
+\end{eulercomment}
+\begin{eulerttcomment}
+    simbol menggunakan bahasa berbasis Lisp untuk menghasilkan jawaban
+    tanpa pembulatan numerik.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Mesin CAS open-source yang sangat andal; performanya menjadi
+\end{eulercomment}
+\begin{eulerttcomment}
+    optimal saat diintegrasikan dengan perangkat lunak front-end seperti
+    Euler Math Toolbox (EMT) untuk memperkaya analisis fungsional.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\end{eulercomment}
+\eulersubheading{R}
+\begin{eulercomment}
+Sejarah (Who, Where, When): Dikembangkan oleh Ross Ihaka dan Robert
+\end{eulercomment}
+\begin{eulerttcomment}
+    Gentleman di University of Auckland, Selandia Baru, pada tahun 1993.
+\end{eulerttcomment}
+\begin{eulercomment}
+Kegunaan (What, Why): Menganalisis data, memanipulasi dataset besar, dan
+\end{eulercomment}
+\begin{eulerttcomment}
+    membuat representasi grafik statistik yang berkualitas untuk publikasi
+    riset.
+\end{eulerttcomment}
+\begin{eulercomment}
+Cara Kerja (How): Memproses baris perintah scripting yang mengoperasikan
+\end{eulercomment}
+\begin{eulerttcomment}
+    tipe data bervektor dan data frame di dalam RStudio atau antarmuka R
+    konvensional.
+\end{eulerttcomment}
+\begin{eulercomment}
+Evaluasi: Standar emas di kalangan ahli statistik akademik. R menawarkan
+\end{eulercomment}
+\begin{eulerttcomment}
+    pustaka analisis probabilitas, visualisasi, dan matematika komputasi
+    yang sangat melimpah secara gratis.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+
+\begin{eulercomment}
+\eulerheading{Kesimpulan}
+\begin{eulercomment}
+Berdasarkan hasil identifikasi dan kajian ini, terbukti bahwa setiap
+\end{eulercomment}
+\begin{eulerttcomment}
+    perangkat lunak memiliki karakteristik dan sasaran operasional yang
+    berbeda. Software seperti GeoGebra, Desmos, dan Photomath lebih
+    berorientasi pada pendidikan dan visualisasi interaktif yang intuitif.
+    GeoGebra terbukti sangat krusial dalam perkuliahan untuk merender
+    kurva multivariabel dan menganalisis daerah kelayakan dalam persoalan
+    optimisasi atau program linear.
+\end{eulerttcomment}
+\begin{eulercomment}
+
+Selain alat pembelajaran, terdapat ekosistem komputasi saintifik seperti
+\end{eulercomment}
+\begin{eulerttcomment}
+    MATLAB, GNU Octave, dan Python yang unggul dalam pemrosesan numerik
+    berkinerja tinggi, serta Mathematica, Maple, dan Maxima yang memimpin
+    domain komputasi simbolik dan aljabar abstrak (CAS). Pemanfaatan
+    Maxima melalui integrasi Euler Math Toolbox dan penggunaan bahasa R
+    telah membuktikan efisiensi analisis matematis dan pengolahan
+    statistika tanpa bergantung pada lisensi komersial. Pada akhirnya,
+    tidak ada satu pun software tunggal yang dapat menjawab seluruh
+    kompleksitas ranah matematika; kemampuan menguasai kombinasi berbagai
+    perangkat lunak dan menempatkannya sesuai konteks penyelesaian masalah
+    adalah kunci utama dalam kompetensi matematika komputasi modern.
+\end{eulerttcomment}
+\end{eulernotebook}
+\end{document}
