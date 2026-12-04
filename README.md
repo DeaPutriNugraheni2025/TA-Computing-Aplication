@@ -1,4 +1,8 @@
 # TA-Computing-Aplication
 Repository yang berisikan file file tugas Aplikasi Komnputer
 
-[Lihat tugas 1](
+- [Folder Images](Images/)
+- [Folder LaTeX](LaTeX/)
+- [Folder Markdown](Markdown/)
+- [Folder Notebook](Notebook/)
+- [Folder PDF](PDF/)
