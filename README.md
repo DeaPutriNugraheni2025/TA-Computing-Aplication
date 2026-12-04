@@ -1,6 +1,6 @@
 # TA-Computing-Aplication
 
-Repository yang berisikan file-file tugas Aplikasi Komputer.
+Repositori ini berisi kumpulan dokumen, skrip komputasi, dan laporan hasil pengerjaan tugas pada mata kuliah Aplikasi Komputer. Seluruh berkas telah dikelompokkan ke dalam direktori berikut berdasarkan format filenya:
 
 - [Folder Images](Images/)
 - [Folder LaTeX](LaTeX/)
